@@ -1,0 +1,19 @@
+# Environment variables - Contains secret API keys
+.env
+
+# Google Cloud credentials and tokens - Highly sensitive!
+credentials.json
+token.json
+
+# Python virtual environment folder
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE-specific folders (optional but good practice)
+.vscode/
+.idea/
